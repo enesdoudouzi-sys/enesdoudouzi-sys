@@ -13,7 +13,7 @@ Verfügbar für Freelance-Projekte: Web-Entwicklung, KI-Integration, Security-To
 |---|---|---|
 | [KI Code-Review-Agent](https://github.com/enesdoudouzi-sys/code-review-agent) | FastAPI · React · TypeScript · Docker | [▲ Vercel](https://code-review-agent-js5w.vercel.app) |
 | [CyberShield — SOC Dashboard](https://github.com/enesdoudouzi-sys/security-dashboard) | Next.js · TypeScript · FastAPI | [▲ GitHub Pages](https://enesdoudouzi-sys.github.io/security-dashboard/) |
-| [KI-Chat](https://github.com/enesdoudouzi-sys/ki-app) | Next.js · TypeScript · Playwright · Vitest | [▲ Vercel](https://ki-app-eta.vercel.app) |
+| [KI-Tool Suite](https://github.com/enesdoudouzi-sys/ki-tool) | JavaScript · Transformers.js · GitHub Pages | [▲ GitHub Pages](https://enesdoudouzi-sys.github.io/ki-tool/) |
 | [Smart Order Processing](https://github.com/intelligent-process-lab/smart-order-processing) | FastAPI · React · TypeScript · Docker | Open Source |
 
 ---
