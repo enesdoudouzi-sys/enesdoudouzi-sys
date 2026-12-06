@@ -19,7 +19,6 @@ Ich entwickle Webanwendungen vom Frontend bis zur API. Mein Schwerpunkt liegt au
 - [RAG Document Q&A](https://github.com/enesdoudouzi-sys/rag-document-qa) · [Live API](https://rag-document-qa-api-318293260539.europe-west3.run.app) — PDF-Upload, semantische Suche und Antworten mit Dokumentquellen.
 - [ProDoc AI](https://github.com/enesdoudouzi-sys/prodoc-ai) — Dokumentextraktion und BPMN-Prozessvisualisierung.
 - [Multi-Agent Research](https://github.com/enesdoudouzi-sys/multi-agent-research) · [Kubernetes/GitOps-Infra](https://github.com/enesdoudouzi-sys/multi-agent-research-infra) — LangGraph, FastAPI und React.
-- [Fake Bank Security Lab](https://github.com/enesdoudouzi-sys/fake-bank-security-lab) — Repository noch leer; derzeit nicht als fertiges Projekt aufgeführt.
 
 ## Technologien
 
