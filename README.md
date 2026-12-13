@@ -1,27 +1,34 @@
 # Enes Doudouzi
 
-**Junior Softwareentwickler · Python / FastAPI · React / TypeScript**
+**Logistik und Luftfracht · SAP EWM/MM · Prozessdigitalisierung**
 
-Ich baue Webanwendungen vom Frontend bis zur API. Mein Schwerpunkt liegt auf Python-Backends, klaren REST-Schnittstellen und benutzerfreundlichen Full-Stack-Produkten. Ich suche eine Einstiegsposition in der Softwareentwicklung, besonders im Backend- oder Full-Stack-Bereich.
+Ich verbinde operative Erfahrung in Lagerlogistik und internationaler Luftfracht mit praktischem Know-how in Softwareentwicklung und Automatisierung. Mein Schwerpunkt liegt darauf, Abläufe im Tagesgeschäft zu verstehen und digitale Lösungen zu entwickeln, die konkrete betriebliche Aufgaben abbilden.
+
+## Berufliches Profil
+
+- **Lagerlogistik und SAP EWM:** Steuerung von Wareneingang und Warenausgang, Bestandskontrolle und Retourenabwicklung.
+- **Luftfracht und Zoll:** Koordination von mehr als 20 internationalen Sendungen pro Woche sowie Abwicklung von Export- und Zollvorgängen im ATLAS-Verfahren.
+- **Auftragssteuerung:** Kontrolle von ERP-Aufträgen und Prüfung von Versand- und Exportdokumenten auf Vollständigkeit und formale Richtigkeit.
+- **Koordination und Führung:** Abstimmung mit Airlines, Agenten, Kunden und internen Bereichen auf Deutsch und Englisch; Einsatzplanung und Anleitung von Teams mit bis zu 10 Mitarbeitenden.
+- **SAP MM:** Kenntnisse aus Weiterbildung und praktischer Anwendung in Auftragssteuerung und Warenpflege.
+- **Prozessdigitalisierung:** Entwicklung eigener Anwendungen mit Python und JavaScript; Kenntnisse in Docker, Kubernetes und CI/CD.
 
 ## Ausgewählte Projekte
 
-| Projekt | Was ich umgesetzt habe |
+| Projekt | Umsetzung |
 |---|---|
-| [Lernsterne (Antona)](https://github.com/enesdoudouzi-sys/antona) · [App](https://enesdoudouzi-sys.github.io/antona) | Lern- und Spiel-App für Kinder mit FastAPI-Backend, KI-generierten Aufgaben und PWA-Frontend. |
-| [KI Code Review Agent](https://github.com/enesdoudouzi-sys/code-review-agent) · [Live-Demo](https://code-review-agent-js5w.vercel.app) | Full-Stack-Code-Review mit React, TypeScript und FastAPI. Der Agent nutzt Tools, begrenzt seine Iterationen und wird mit gemockten LLM-Aufrufen getestet. |
-| [IQ Quiz](https://github.com/enesdoudouzi-sys/iq-quiz-v2) · [Spielen](https://enesdoudouzi-sys.github.io/iq-quiz-v2) | Mehrsprachige Quiz-Anwendung mit FastAPI, PostgreSQL/SQLite, Android-App und serverseitiger Auswertung. |
-| [KI Textanalyse](https://github.com/enesdoudouzi-sys/ki-tool) | Browserbasierte Textanalyse mit Transformers.js, ohne eigenes Backend oder API-Schlüssel. |
+| [Lernsterne (Antona)](https://github.com/enesdoudouzi-sys/antona) · [Live-App](https://enesdoudouzi-sys.github.io/antona) | Lernanwendung mit PWA-Frontend, FastAPI-Backend und KI-generierten Mathematikaufgaben. |
+| [KI Code Review Agent](https://github.com/enesdoudouzi-sys/code-review-agent) · [Live-Demo](https://code-review-agent-js5w.vercel.app) | Full-Stack-Anwendung mit React, TypeScript und FastAPI zur KI-gestützten Codeanalyse. |
+| [IQ Quiz](https://github.com/enesdoudouzi-sys/iq-quiz-v2) · [Live-App](https://enesdoudouzi-sys.github.io/iq-quiz-v2) | Mehrsprachige Quiz-Anwendung mit FastAPI-Backend, Datenbankanbindung und Android-App. |
+| [CyberShield Security Dashboard](https://github.com/enesdoudouzi-sys/security-dashboard) · [Live-Demo](https://enesdoudouzi-sys.github.io/security-dashboard/) | Security-Dashboard mit Next.js, TypeScript und FastAPI. |
 
 ## Technologien
 
-**Backend:** Python · FastAPI · REST · PostgreSQL · SQLite  
-**Frontend:** TypeScript · JavaScript · React · HTML · CSS  
-**Werkzeuge:** Git · Docker · GitHub Actions · pytest · Vitest  
-**KI:** Gemini API · Transformers.js
+**Entwicklung:** Python · JavaScript · TypeScript · React · FastAPI · REST  
+**Daten und Betrieb:** PostgreSQL · SQLite · Docker · Kubernetes · GitHub Actions  
+**Logistiksysteme:** SAP EWM · SAP MM · ATLAS  
+**Zusammenarbeit:** Deutsch · Englisch
 
 ## Kontakt
-
-Ich spreche Deutsch und Englisch.
 
 [LinkedIn](https://www.linkedin.com/in/enesdoudouzi-sys) · [GitHub](https://github.com/enesdoudouzi-sys)
